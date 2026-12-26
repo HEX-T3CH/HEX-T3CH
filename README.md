@@ -2,8 +2,7 @@
  <img src="https://komarev.com/ghpvc/?username=ANGELCASTlEL&style=plastic&color=blue&label=ZAUNITES&abbreviated=true">
 </a>
 
-<p align=center> <img src="https://user18050.na.imgto.link/public/20261226/90f9b43b3550b4230af1242d-untitled301-20261225192927.avif" alt="untitled301-20261225192927.avif" />
-
+<p align=center> <img src="https://user18050.na.imgto.link/public/20261226/79f7506ac7538821c36005a6-screenshot-1798245480871-0.avif" alt="screenshot-1798245480871-0.avif" />
 <p align=center> <img src="https://user18050.na.imgto.link/public/20261226/d50dc8cd9a5b3d6227ab3538-img-3250.avif" alt="img-3250.avif" />
 
 
