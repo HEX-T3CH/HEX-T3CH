@@ -2,7 +2,7 @@
  <img src="https://komarev.com/ghpvc/?username=ANGELCASTlEL&style=plastic&color=blue&label=ZAUNITES&abbreviated=true">
 </a>
 
-wip ^_^
+<p align=center> <img src="https://user18050.na.imgto.link/public/20261226/90f9b43b3550b4230af1242d-untitled301-20261225192927.avif" alt="untitled301-20261225192927.avif" />
 
 
 
